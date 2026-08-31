@@ -22,7 +22,7 @@
   },
   "scripts": {
     "build": "pnpm run type-check",
-    "type-check": "tsc --noEmit -p tsconfig.json",
+    "type-check": "NODE_OPTIONS=--max-old-space-size=4096 tsc --noEmit -p tsconfig.json",
     "test": "vitest run"
   }
 }
